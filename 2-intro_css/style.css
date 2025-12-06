@@ -1,0 +1,29 @@
+h1 {
+  color: red;
+}
+
+p {
+  border: 1px black solid;
+  padding: 10px 5px 7px 10px;
+
+}
+
+img {
+  border: 2px blue solid;
+  padding: 20px;
+}
+
+a {
+  /* color: green; */
+  text-decoration: none;
+  background-color: rgba(0, 125, 100, 0.5);
+  padding: 10px;
+  border-radius: 10px;
+  /* text-align: center; */
+  /* border: 1px solid green; */
+}
+
+div {
+  background-color: green;
+  width: 70%;
+}
